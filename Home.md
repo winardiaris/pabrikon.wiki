@@ -1,1 +1,1 @@
-Welcome to the pabrik-ikon wiki!
+Welcome to the pabrikon wiki!
