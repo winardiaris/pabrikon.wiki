@@ -1,0 +1,114 @@
+## Style 1
+- actions
+	- 16
+	- 22
+	- 24
+	- 32
+	- 48
+	- 68
+	- 96
+	- 128
+	- scalable
+- animations
+	- 16
+	- 22
+	- 24
+	- 32
+	- 48
+	- 68
+	- 96
+	- 128
+	- scalable
+- apps
+	- 16
+	- 22
+	- 24
+	- 32
+	- 48
+	- 68
+	- 96
+	- 128
+	- scalable
+- categories
+	- 16
+	- 22
+	- 24
+	- 32
+	- 48
+	- 68
+	- 96
+	- 128
+	- scalable
+- devices
+	- 16
+	- 22
+	- 24
+	- 32
+	- 48
+	- 68
+	- 96
+	- 128
+	- scalable
+- emblems
+	- 16
+	- 22
+	- 24
+	- 32
+	- 48
+	- 68
+	- 96
+	- 128
+	- scalable
+- io
+	- 16
+	- 22
+	- 24
+	- 32
+	- 48
+	- 68
+	- 96
+	- 128
+	- scalable
+- mimetypes
+	- 16
+	- 22
+	- 24
+	- 32
+	- 48
+	- 68
+	- 96
+	- 128
+	- scalable
+- places
+	- 16
+	- 22
+	- 24
+	- 32
+	- 48
+	- 68
+	- 96
+	- 128
+	- scalable
+- status
+	- 16
+	- 22
+	- 24
+	- 32
+	- 48
+	- 68
+	- 96
+	- 128
+	- scalable
+- stock
+	- 16
+	- 22
+	- 24
+	- 32
+	- 48
+	- 68
+	- 96
+	- 128
+	- scalable
+- data/					<= `This contains CSV files of symlinks data`
+
+The `* .svg` files will be stored in the `scalable` folder.

@@ -1,0 +1,114 @@
+## Style 2
+- 8x8
+	- actions
+	- apps
+	- categories
+	- devices
+	- emblems
+	- emotes
+	- mimetypes
+	- places
+	- status
+- 16x16
+	- actions
+	- apps
+	- categories
+	- devices
+	- emblems
+	- emotes
+	- mimetypes
+	- places
+	- status
+- 22x22
+	- actions
+	- apps
+	- categories
+	- devices
+	- emblems
+	- emotes
+	- mimetypes
+	- places
+	- status
+- 24x24
+	- actions
+	- apps
+	- categories
+	- devices
+	- emblems
+	- emotes
+	- mimetypes
+	- places
+	- status
+- 32x32
+	- actions
+	- apps
+	- categories
+	- devices
+	- emblems
+	- emotes
+	- mimetypes
+	- places
+	- status
+- 48x48
+	- actions
+	- apps
+	- categories
+	- devices
+	- emblems
+	- emotes
+	- mimetypes
+	- places
+	- status
+- 64x64
+	- actions
+	- apps
+	- categories
+	- devices
+	- emblems
+	- emotes
+	- mimetypes
+	- places
+	- status
+- 96x96
+	- actions
+	- apps
+	- categories
+	- devices
+	- emblems
+	- emotes
+	- mimetypes
+	- places
+	- status
+- 256x256
+	- actions
+	- apps
+	- categories
+	- devices
+	- emblems
+	- emotes
+	- mimetypes
+	- places
+	- status
+- 512x512
+	- actions
+	- apps
+	- categories
+	- devices
+	- emblems
+	- emotes
+	- mimetypes
+	- places
+	- status
+- scalable
+	- actions
+	- apps
+	- categories
+	- devices
+	- emblems
+	- emotes
+	- mimetypes
+	- places
+	- status
+- data/					<= `This contains CSV files of symlinks data`
+
+The `* .svg` files will be stored in the `scalable/TYPE_DIR/` folder.
